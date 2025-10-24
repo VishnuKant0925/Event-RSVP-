@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "817507531981",
+    "project_id": "andriodapp-4484d",
+    "storage_bucket": "andriodapp-4484d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:817507531981:android:ecc3d86c0f65e6a8ddbd84",
+        "android_client_info": {
+          "package_name": "com.example.eventrsvp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArTw9U8XVFjVrJsgGbCyH5X2N-UvrRZi0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
